@@ -26,9 +26,18 @@ You should now see "APP BOT USER" details. Take note of the token.
 
 To invite the bot to your server, use the link below:
 
-`https://discordapp.com/oauth2/authorize?&client_id=[client ID]&scope=bot&permissions=0`
+`https://discordapp.com/oauth2/authorize?&client_id=[client ID]&scope=bot&permissions=59392`
 
 Replace `[client ID]` with the Client ID you can find under "APP DETAILS".
+
+S'argo requires the following permissions to operate:
+```
+Send Messages
+Manage Messages
+Embed Links
+Attach Files
+```
+When inviting the bot to your server, make sure it has these permissions!
 
 ## Step 3: Editing your Settings.xml
 Using any text editing software, open up the `new_Settings_([version]).xml` file that you downloaded on Step 1.
