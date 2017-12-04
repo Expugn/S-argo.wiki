@@ -14,11 +14,9 @@ S-argo.jar
 ```
 Download the latest .jar file through releases and place it in the appropriate location like normal.
 
-With v2 of S'argo, you can no longer grab the latest Settings.xml via `update settings`. Instead, the Settings.xml file  
-will be provided in the releases along with the .jar file.
+With v2 of S'argo, you can no longer grab the latest Settings.xml via `update settings`. Instead, the Settings.xml file will be provided in the releases along with the .jar file.
 
-Modify the settings file with your desired settings and rename it to `Settings.xml` and place it in the appropriate  
-location.
+Modify the settings file with your desired settings and rename it to `Settings.xml` and place it in the appropriate location.
 
 Delete **ALL** files/folders in your `/images/` folder. Your folder should now look like:
 ```
