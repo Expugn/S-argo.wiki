@@ -46,7 +46,7 @@ In the `BotSettings` category, replace **YOUR_BOT_TOKEN_HERE** with the token th
 
 Replace **BOT_OWNER_DISCORD_ID_HERE** with your Discord user ID.  
 If you don't know what your Discord ID is, go to "User Settings" > "Appearance" in your Discord client and turn on
-"Developer Mode" which is located under the "Advvanced" category.  
+"Developer Mode" which is located under the "Advanced" category.  
 Once Developer Mode is enabled, you can now right click your name/profile picture and click "Copy ID".  
 Paste the ID over **BOT_OWNER_DISCORD_ID_HERE**.
 
