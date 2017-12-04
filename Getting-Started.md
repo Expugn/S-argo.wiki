@@ -64,7 +64,7 @@ Extract the contents of the `S.argo.v[version].zip` file and keep `Sargo.jar` fi
 Your bot folder should now look like the following:
 ```
 /data/
-    - Settings.xml
+    Settings.xml
 Sargo.jar
 ```
 
