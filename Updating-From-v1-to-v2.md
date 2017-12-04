@@ -20,7 +20,7 @@ will be provided in the releases along with the .jar file.
 Modify the settings file with your desired settings and rename it to `Settings.xml` and place it in the appropriate  
 location.
 
-Delete **ALL** files/folders in your `images` folder. Your folder should now look like:
+Delete **ALL** files/folders in your `/images/` folder. Your folder should now look like:
 ```
 /data/
     /Users/
@@ -30,7 +30,7 @@ Delete **ALL** files/folders in your `images` folder. Your folder should now loo
 Sargo.jar
 ```
 
-Start up the bot; two new folders `System` and `Items` should be created in your empty `images` folder.
+Start up the bot; two new folders `/images/System/` and `/images/Items/` should be created in your empty `/images/` folder.
 
 Run the command `update r` to download the latest `Banners.xml` and all the required images.
 
