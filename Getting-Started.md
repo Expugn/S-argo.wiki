@@ -1,0 +1,73 @@
+**This guide is for v2 of S'argo.**
+
+**This guide is written for Windows operating systems. Mac OSX and Linux may be different.**
+
+## Step 1: Downloading the Files
+Download the latest version of the following files:
+* `S.argo.v[version].zip`
+* `new_Settings_([version]).xml`
+
+You can find all the files you need in the [Releases](https://github.com/Expugn/S-argo/releases "Releases Page") page.
+
+Put the files in a new folder.
+
+## Step 2: Creating a New Discord App
+**If you already know how to create a Discord App/have an existing one, skip to Step 3**
+
+Visit https://discordapp.com/developers/applications/me and login if you aren't logged in.
+
+Click "New App" and give your app a name, description, and a cool profile picture.
+
+Once you're done, hit "Create App".
+
+Scroll down and you should see a button that says "Create a Bot User"; click that button and confirm your decision.
+
+You should now see "APP BOT USER" details. Take note of the token.
+
+To invite the bot to your server, use the link below:
+
+`https://discordapp.com/oauth2/authorize?&client_id=[client ID]&scope=bot&permissions=0`
+
+Replace `[client ID]` with the Client ID you can find under "APP DETAILS".
+
+## Step 3: Editing your Settings.xml
+Using any text editing software, open up the `new_Settings_([version]).xml` file that you downloaded on Step 1.
+
+In the `BotSettings` category, replace **YOUR_BOT_TOKEN_HERE** with the token that you obtained from Step 2.
+
+Replace **BOT_OWNER_DISCORD_ID_HERE** with your Discord user ID.  
+If you don't know what your Discord ID is, go to "User Settings" > "Appearance" in your Discord client and turn on
+"Developer Mode" which is located under the "Advvanced" category.  
+Once Developer Mode is enabled, you can now right click your name/profile picture and click "Copy ID".  
+Paste the ID over **BOT_OWNER_DISCORD_ID_HERE**.
+
+Modify any settings as you please in the file. There should be comments in the file that explain what each setting does.
+
+When you are done modifying settings, save the file and rename it to be `Settings.xml`.
+
+## Step 4: Setting Up The Bot
+Create a new folder named `data` in the new folder you made in Step 1.
+
+Move the `Settings.xml` file into the `data` folder.
+
+Extract the contents of the `S.argo.v[version].zip` file and keep `Sargo.jar` file in the same folder.
+
+Your bot folder should now look like the following:
+```
+/data/
+    - Settings.xml
+Sargo.jar
+```
+
+## Step 5: Starting Up The Bot
+Run `Sargo.jar`; You should (hopefully) see that your bot is online.
+
+S'argo automatically downloads the latest `System` and `Item` images. You should see that  
+there a new `images` folder has been created. If you look inside, you should see that there
+are two folders named `Items` and `System` with images inside. If you do, great; if not, then
+oops, something went wrong. Make sure you followed the instructions above carefully!
+
+Wait! We aren't done yet! Run the command `update r` to grab the Banners.xml file and all the
+new images automatically.
+
+Once the download is finished, the bot setup is now complete!
