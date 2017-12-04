@@ -7,3 +7,4 @@
 * [Scout Masters](https://github.com/Expugn/S-argo/wiki/Scout-Masters "Scout Masters Edit Guide")
 * [Shop Listings](https://github.com/Expugn/S-argo/wiki/Shop-Listings "Shop Listings Edit Guide")
 * [Custom Banners](https://github.com/Expugn/S-argo/wiki/Custom-Banners "Banners.xml Edit Guide")
+* [Scout Rates](https://github.com/Expugn/S-argo/wiki/Scout-Rates "Scout Rates Edit Guide")
