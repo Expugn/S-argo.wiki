@@ -57,7 +57,7 @@ When you are done modifying settings, save the file and rename it to be `Setting
 ## Step 4: Setting Up The Bot
 Create a new folder named `data` in the new folder you made in Step 1.
 
-Move the `Settings.xml` file into the `data` folder.
+Move the `Settings.xml` file into the `/data/` folder.
 
 Extract the contents of the `S.argo.v[version].zip` file and keep `Sargo.jar` file in the same folder.
 
@@ -71,9 +71,9 @@ Sargo.jar
 ## Step 5: Starting Up The Bot
 Run `Sargo.jar`; You should (hopefully) see that your bot is online.
 
-S'argo automatically downloads the latest `System` and `Item` images. You should see that  
-there a new `images` folder has been created. If you look inside, you should see that there
-are two folders named `Items` and `System` with images inside. If you do, great; if not, then
+S'argo automatically downloads the latest **System** and **Item** images. You should see that  
+there a new `/images/` folder has been created. If you look inside, you should see that there
+are two folders named `/images/Items/` and `/images/System/` with images inside. If you do, great; if not, then
 oops, something went wrong. Make sure you followed the instructions above carefully!
 
 Wait! We aren't done yet! Run the command `update r` to grab the Banners.xml file and all the
