@@ -1,4 +1,4 @@
-**This guide is for v2 of S'argo.**
+**This guide is for v2 of S'argo. If you have an existing v1 S'argo folder, please read [this guide](https://github.com/Expugn/S-argo/wiki/Updating-From-v1-to-v2 "v1 to v2 Update Guide").**
 
 **This guide is written for Windows operating systems. Mac OSX and Linux may be different.**
 
