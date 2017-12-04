@@ -1,0 +1,8 @@
+Welcome to the S'argo wiki!
+
+This wiki should contain in-depth guides on how to set the bot up, update, or  
+how to make custom modifications to the bot. More pages will be added as I go  
+I guess.
+
+These wiki pages are written for bot version 2.0 and up; there will be no  
+documentation for v1.0.
