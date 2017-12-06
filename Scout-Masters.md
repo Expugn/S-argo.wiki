@@ -95,3 +95,11 @@ Type your file name between the `<ScoutMaster>` and `</ScoutMaster>`. So for exa
 Save your `Settings.xml` file and your new Scout Master should be operational assuming that there are no errors.
 
 Changes won't be made until a command is sent or the bot is restarted.
+
+## Examples
+Need some examples? Here are the "Secret Words" from S'argo v1 converted into Scout Master form.
+[Ushi.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Ushi.xml "Ushi Scout Master")  
+[Legacy.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Legacy.xml "Legacy ∞ Scout Master")  
+[Tuglow.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Tuglow.xml "Tuglow Scout Master")  
+[Naruto.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Naruto.xml "Naruto Scout Master")  
+[Santa.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Santa.xml "Santa Scout Master")
