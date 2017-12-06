@@ -98,6 +98,7 @@ Changes won't be made until a command is sent or the bot is restarted.
 
 ## Examples
 Need some examples? Here are the "Secret Words" from S'argo v1 converted into Scout Master form.
+
 [Ushi.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Ushi.xml "Ushi Scout Master")  
 [Legacy.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Legacy.xml "Legacy ∞ Scout Master")  
 [Tuglow.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Tuglow.xml "Tuglow Scout Master")  
