@@ -8,3 +8,4 @@
 * [Shop Listings](https://github.com/Expugn/S-argo/wiki/Shop-Listings "Shop Listings Edit Guide")
 * [Custom Banners](https://github.com/Expugn/S-argo/wiki/Custom-Banners "Banners.xml Edit Guide")
 * [Scout Rates](https://github.com/Expugn/S-argo/wiki/Scout-Rates "Scout Rates Edit Guide")
+* [Data Repository](https://github.com/Expugn/S-argo/wiki/Data-Repository "Data Repository Edit Guide")
