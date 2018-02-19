@@ -11,6 +11,8 @@ You can find all the files you need in the [Releases](https://github.com/Expugn/
 
 Put the files in a new folder.
 
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/1-1.PNG]]
+
 ## Step 2: Creating a New Discord App
 **If you already know how to create a Discord App/have an existing one, skip to Step 3**
 
@@ -18,9 +20,13 @@ Visit https://discordapp.com/developers/applications/me and login if you aren't 
 
 Click "New App" and give your app a name, description, and a cool profile picture.
 
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/2-1.PNG]]
+
 Once you're done, hit "Create App".
 
 Scroll down and you should see a button that says "Create a Bot User"; click that button and confirm your decision.
+
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/2-2.PNG]]
 
 You should now see "APP BOT USER" details. Take note of the token.
 
@@ -29,6 +35,8 @@ To invite the bot to your server, use the link below:
 `https://discordapp.com/oauth2/authorize?&client_id=[client ID]&scope=bot&permissions=59392`
 
 Replace `[client ID]` with the Client ID you can find under "APP DETAILS".
+
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/2-3.PNG]]
 
 S'argo requires the following permissions to operate:
 ```
@@ -39,10 +47,14 @@ Attach Files
 ```
 When inviting the bot to your server, make sure it has these permissions!
 
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/2-4.PNG]]
+
 ## Step 3: Editing your Settings.xml
 Using any text editing software, open up the `new_Settings_([version]).xml` file that you downloaded on Step 1.
 
 In the `BotSettings` category, replace **YOUR_BOT_TOKEN_HERE** with the token that you obtained from Step 2.
+
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/3-1.PNG]]
 
 Replace **BOT_OWNER_DISCORD_ID_HERE** with your Discord user ID.  
 If you don't know what your Discord ID is, go to "User Settings" > "Appearance" in your Discord client and turn on
@@ -54,8 +66,12 @@ Modify any settings as you please in the file. There should be comments in the f
 
 When you are done modifying settings, save the file and rename it to be `Settings.xml`.
 
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/3-2.PNG]]
+
 ## Step 4: Setting Up The Bot
 Create a new folder named `data` in the new folder you made in Step 1.
+
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/4-1.PNG]]
 
 Move the `Settings.xml` file into the `/data/` folder.
 
@@ -68,6 +84,10 @@ Your bot folder should now look like the following:
 Sargo.jar
 ```
 
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/4-2.PNG]]
+
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/4-3.PNG]]
+
 ## Step 5: Starting Up The Bot
 Run `Sargo.jar`; You should (hopefully) see that your bot is online.
 
@@ -78,5 +98,19 @@ oops, something went wrong. Make sure you followed the instructions above carefu
 
 Wait! We aren't done yet! Run the command `update r` to grab the Banners.xml file and all the
 new images automatically.
+
+How you call the bot to run the `update r` command depends on how you modified your `Settings.xml` file.
+
+If your `Settings.xml` file looks like:  
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/5-1.PNG]]
+
+Then call the bot like so:  
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/5-2.PNG]]
+
+If your `Settings.xml` file looks like:  
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/5-3.PNG]]
+
+Then call the bot like so:  
+[[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/5-4.PNG]]
 
 Once the download is finished, the bot setup is now complete!
