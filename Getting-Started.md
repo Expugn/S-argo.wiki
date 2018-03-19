@@ -89,7 +89,19 @@ Sargo.jar
 [[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/4-3.PNG]]
 
 ## Step 5: Starting Up The Bot
-Run `Sargo.jar`; You should (hopefully) see that your bot is online.
+-----
+###### OPTIONAL STEP  
+If you prefer to see what's happening behind the scenes and are on a Windows based OS, you can create a `.bat` file to start the bot with.  
+1. Open Notepad and type `java -jar Sargo.jar`.  
+2. Click File -> Save As.  
+3. Change `Save as type:` to `All Files`.  
+4. Save the file as `run.bat` and put it in the same folder where `Sargo.jar` is.
+
+Now, instead of using `Sargo.jar` you can use `run.bat` to start the bot.
+
+-----
+
+Run `Sargo.jar` (or `run.bat` if you followed the optional step); You should (hopefully) see that your bot is online.
 
 S'argo automatically downloads the latest **System** and **Item** images. You should see that  
 there a new `/images/` folder has been created. If you look inside, you should see that there
@@ -116,6 +128,8 @@ Then call the bot like so:
 Once the download is finished, the bot setup is now complete!
 
 -----
+
+> **NOTE: DISCORD BOTS ONLY RUN AS LONG AS YOUR HOST MACHINE IS RUNNING**. If you are hosting this for a public server and would like to have it run 24/7, you'll need to either leave your computer on OR look into something like Amazon AWS to create a virtual machine to host your bot on.
 
 > If you need a command list that's more advanced than the bot's built in help menu, [click here](https://github.com/Expugn/S-argo#commands "README.md #commands")!
 
