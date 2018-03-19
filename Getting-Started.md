@@ -114,3 +114,9 @@ Then call the bot like so:
 [[https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/wiki/getting-started/5-4.PNG]]
 
 Once the download is finished, the bot setup is now complete!
+
+-----
+
+> If you need a command list that's more advanced than the bot's built in help menu, [click here](https://github.com/Expugn/S-argo#commands "README.md #commands")!
+
+> For help with updating the bot or grabbing the latest banners, [read this guide](https://github.com/Expugn/S-argo/wiki/Updating "S'argo Updating Guide").
