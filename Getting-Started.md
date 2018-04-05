@@ -1,1 +1,1 @@
-WIP
+[⚠️] This guide is written for S'argo `v2.8` and above. For any version lower than `v2.8`, the previous getting-started guide can be found [here](https://github.com/Expugn/S-argo/wiki/Getting-Started-(v2.7-and-below)).
