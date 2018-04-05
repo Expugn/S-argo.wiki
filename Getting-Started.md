@@ -7,7 +7,8 @@
 2. Creating A New Discord Application
 3. Starting Up S'argo For The First Time
 4. Starting Up S'argo For The Second Time
-5. Notes
+5. Updating
+6. Notes
 -----
 ## Downloading S'argo
 [⚠️] The latest version and previous versions of S'argo can be found in the [**Releases page**](https://github.com/Expugn/S-argo/releases "Releases Page").  
@@ -103,9 +104,22 @@ Once the update process is finished, the bot setup is now complete!
 Check out the [**Settings guide**](https://github.com/Expugn/S-argo/wiki/Settings) for tons of information on how to adjust the bot to your preference.
 
 -----
+## Updating
+Overtime, there will be more updates to S'argo and the list of banners as *Sword Art Online: Memory Defrag* continues to update. To keep up to date with these updates, just follow these simple instructions.
+
+###### Updating S'argo
+1. Download the latest version the same way you downloaded it on step one of this guide.
+2. Extract and replace your older `Sargo.jar` with the latest `Sargo.jar`.
+
+###### Updating Banners
+1. Run the `update` command.
+2. Wait for the download to finish.
+
+###### Other Possible Changes...
+If an uncommon change (settings update, system file update, etc) has been made, you will be alerted about it in the change logs for the latest version. Instructions will be provided there, so make sure you read the change logs carefully.
+
+-----
 ## Notes
 > **DISCORD BOTS ONLY RUN AS LONG AS YOUR HOST MACHINE IS RUNNING**. If you are hosting this for a public server and would like to have it run 24/7, you'll need to either leave your computer on OR look into something like `Amazon AWS` to create a virtual machine to host your bot on.
 
 > If you need a command list that's more advanced than the bot's built in help menu, [click here](https://github.com/Expugn/S-argo#commands "README.md #commands")!
-
-> For help with updating the bot or grabbing the latest banners, [read this guide](https://github.com/Expugn/S-argo/wiki/Updating "S'argo Updating Guide").
