@@ -469,12 +469,13 @@ settings shop shopitems add <existing-item-name> <item-price> <item-amount>
 [To remove an item from the list]
 settings shop shopitems remove <item-name>
 ```
+[⚠️] If you want to create an item with a name that has spaces, replace any space with a `_`. 
 
 ###### Examples
 > If you wanted to add an item named `Best Deal Ever` that costs `$1` and gives `500 Memory Diamonds`...  
 Use the command `settings shop shopitems add Best_Deal_Ever 1 500`
 
-> If you wanted to edit `Best Deal Ever` so that costs `$0.50` and gives `1000 Memory Diamonds`...  
+> If you wanted to edit `Best Deal Ever` so that it costs `$0.50` and gives `1000 Memory Diamonds`...  
 Use the command `settings shop shopitems add Best_Deal_Ever 0.5 1000`
 
 > If you realized your `Best Deal Ever` listing caused an inflation in Memory Diamonds and you want to remove it...  
