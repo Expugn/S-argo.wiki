@@ -1,5 +1,7 @@
 ### Warning! You are now entering _uncharted territory_. Proceeding forward may cause issues with your bot that have not been tested. Tread carefully!
 
+[⚠️] This guide was written for S'argo `v2.7` and below. For an updated method of adding/removing shop listings, please review the [settings guide](https://github.com/Expugn/S-argo/wiki/Settings)
+
 "_**Shop Listings**_" refers to the available Memory Diamond bundles that the user can see and purchase when they use the `shop` command.
 
 To add/edit/remove Shop Listings, follow these instructions:
