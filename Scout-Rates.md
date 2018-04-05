@@ -1,5 +1,7 @@
 ### Warning! You are now entering _uncharted territory_. Proceeding forward may cause issues with your bot that have not been tested. Tread carefully!
 
+[⚠️] This guide has been written for S'argo `v2.7` and below. Although the editing of `Settings.xml` is outdated, the end result of how the rates are affected persist. 
+
 ## Scout Rates
 To edit the scout rates, find this section in your `Settings.xml` file:
 ```
