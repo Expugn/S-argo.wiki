@@ -3,7 +3,13 @@ Previous bot versions use a different method of editing settings.
 
 -----
 ### Importing Your Settings From Previous Versions
-wip.
+If you have an existing `Settings.xml` from `v2.7` or lower of S'argo and the `v2.8` and above core setting files do not exist, S'argo will automatically import your settings to the new system when you start up the bot.
+
+Before you launch the bot, you should save a copy of your `Settings.xml` file until you confirm all your settings are correct after the import.
+
+When importing, all settings will be imported EXCEPT the following:
+1. NoGUI (GUI use is deprecated as of `v2.8`.)
+2. UseMention (S'argo can be called by being mentioned AND through the command prefix as of `v2.8`.)
 
 -----
 ### Using The Settings Command
