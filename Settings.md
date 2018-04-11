@@ -26,6 +26,17 @@ settings <category> <setting> <add/remove/set> <value>
 | `settings <category> <setting> <add/remove/set> <value>` | Modify the value of `<setting>`. More details below.  |
 
 -----
+### Editing Your Setting Files Manually
+If you prefer editing your settings by hand and not by command, the option to do so is available.  
+
+You can find all setting files in the `/data/settings/` folder. Unlike `v2.7` and lower of S'argo, the setting files  
+are separated by type. Open the files with your preferred text editor.
+
+Unlike editing with command, nothing will stop you from adding an invalid setting, so be careful.
+
+Once you finish making your changes, you'll need to use the `reload` command to reload your setting files OR you can restart the bot.
+
+-----
 ## Login Settings
 Login settings include the following settings:
 
