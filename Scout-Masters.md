@@ -27,20 +27,30 @@ Once the ScoutMaster file is loaded, the bot's playing message will look like th
 Images refers to the area boxed in red:  
 [[https://i.imgur.com/2fxtELJ.png]]
 
-There are four different images that are required:  
-[[https://i.imgur.com/s6UNSKk.png]] **Smile**  
-[[https://i.imgur.com/5yeqtPm.png]] **Grin**  
-[[https://i.imgur.com/62BuAdp.png]] **Smug**  
-[[https://i.imgur.com/GnKBW59.png]] **Flowers**  
+There are five different images that are required:  
+<img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_SAO_Smile.png?raw=true" alt="Smile" width="100" height="100"> <img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_ALO_Smile.png?raw=true" alt="Smile" width="100" height="100"> **Smile**  
+<img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_SAO_Grin.png?raw=true" alt="Grin" width="100" height="100"> <img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_ALO_Grin.png?raw=true" alt="Grin" width="100" height="100"> **Grin**  
+<img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_SAO_Smug.png?raw=true" alt="Smug" width="100" height="100"> <img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_ALO_Smug.png?raw=true" alt="Smug" width="100" height="100"> **Smug**  
+<img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_SAO_Flowers.png?raw=true" alt="Flowers" width="100" height="100"> <img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_ALO_Flowers.png?raw=true" alt="Flowers" width="100" height="100"> **Flowers**  
+<img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_SAO_Stars.png?raw=true" alt="Stars" width="100" height="100"> <img src="https://github.com/Expugn/S-argo_Data_v2/blob/master/images/System/Argo_ALO_Stars.png?raw=true" alt="Stars" width="100" height="100"> **Stars**  
 For your Scout Master, you should find similar images that match these default images.
 
-Once you've collected your four images, you can upload them to any image host  
+Once you've collected your five images, you can upload them to any image host  
 (preferably one that doesn't expire) and then replace the following lines with a direct URL to the image.
 ```
-<Smile imageURL="YOUR_URL_HERE"/>
-<Grin imageURL="YOUR_URL_HERE"/>
-<Smug imageURL="YOUR_URL_HERE"/>
-<Flowers imageURL="YOUR_URL_HERE"/>
+<!--> ARGO SAO IMAGES <-->
+<SAOSmile imageURL="YOUR_URL_HERE"/>
+<SAOGrin imageURL="YOUR_URL_HERE"/>
+<SAOSmug imageURL="YOUR_URL_HERE"/>
+<SAOFlowers imageURL="YOUR_URL_HERE"/>
+<SAOStars imageURL="YOUR_URL_HERE"/>
+
+<!--> ARGO ALO IMAGES <-->
+<ALOSmile imageURL="YOUR_URL_HERE"/>
+<ALOGrin imageURL="YOUR_URL_HERE"/>
+<ALOSmug imageURL="YOUR_URL_HERE"/>
+<ALOFlowers imageURL="YOUR_URL_HERE"/>
+<ALOStars imageURL="YOUR_URL_HERE"/>
 ```
 
 ## Step 4: Quotes
@@ -98,6 +108,7 @@ Changes won't be made until a command is sent or the bot is restarted.
 
 ## Examples
 Need some examples? Here are the "Secret Words" from S'argo v1 converted into Scout Master form.
+###### These examples are outdated as of v3.0 of S'argo.
 
 [Ushi.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Ushi.xml "Ushi Scout Master")  
 [Legacy.xml](https://raw.githubusercontent.com/Expugn/S-argo_Data_v2/master/data/mods/Legacy.xml "Legacy ∞ Scout Master")  
