@@ -351,10 +351,11 @@ settings scout scoutmaster remove
 
 ### Rates
 ```
-Default Copper (2★) Rate: 0.69
+Default Copper (2★) Rate: 0.65
 Default Silver (3★) Rate: 0.25
 Default Gold (4★) Rate: 0.04
-Default Platinum (5★) Rate: 0.02
+Default Platinum (5★) Rate: 0.03
+Default Platinum6 (6★) Rate: 0.03
 ```
 `Rates` can be edited by using the following commands:
 ```
@@ -369,6 +370,9 @@ settings scout rates gold <percentage-in-decimal>
 
 [To modify the platinum (5★) rate]
 settings scout rates platinum <percentage-in-decimal>
+
+[To modify the platinum6 (6★) rate]
+settings scout rates platinum6 <percentage-in-decimal>
 ```
 [⚠️] If the total of your rates are not equal to `1.0`, you will get a warning if you perform the `settings scout` command.  
 
@@ -377,13 +381,16 @@ settings scout rates platinum <percentage-in-decimal>
 Use the command `settings scout rates copper 0.58`
 
 > If you wanted to set the `Silver (3★)` rates to be `30%`...  
-Use the command `settings scout rates copper 0.3`
+Use the command `settings scout rates silver 0.3`
 
 > If you wanted to set the `Gold (4★)` rates to be `8%`...  
-Use the command `settings scout rates copper 0.08`
+Use the command `settings scout rates gold 0.08`
 
 > If you wanted to set the `Platinum (5★)` rates to be `4%`...  
-Use the command `settings scout rates copper 0.04`
+Use the command `settings scout rates platinum 0.04`
+
+> If you wanted to set the `Platinum6 (6★)` rates to be `64%`...  
+Use the command `settings scout rates platinum6 0.64`
 
 
 ### RecordCrystal
